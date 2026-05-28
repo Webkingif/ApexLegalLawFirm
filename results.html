@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Results | Apex Legal Group</title>
+    <link rel="stylesheet" href="header.css">
+
+    <style>
+        /* Base & Shared Styles */
+        :root {
+            --primary-color: #0b2239;
+            --secondary-color: #d4af37;
+            --text-dark: #333333;
+            --text-light: #f4f4f4;
+            --bg-light: #ffffff;
+            --bg-gray: #f9f9fb;
+            --font-heading: 'Georgia', serif;
+            --font-body: 'Arial', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+
+
+        .page-hero {
+            background: linear-gradient(rgba(11, 34, 57, 0.9), rgba(11, 34, 57, 0.9)), url('https://images.unsplash.com/photo-1589994965851-a8f479c573a9?auto=format&fit=crop&q=80&w=1920') center/cover;
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 5%;
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+        }
+
+        /* Results Styles */
+        .results-section {
+            padding: 5rem 5%;
+        }
+
+        .disclaimer {
+            text-align: center;
+            font-style: italic;
+            color: #777;
+            margin-bottom: 3rem;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .result-card {
+            background: var(--bg-gray);
+            padding: 2.5rem;
+            border-left: 5px solid var(--secondary-color);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .result-amount {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .result-type {
+            font-weight: bold;
+            text-transform: uppercase;
+            color: var(--secondary-color);
+            letter-spacing: 1px;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 3rem 5% 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-col h4 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1rem;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">Apex Legal</div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="practice-areas.html">Practice Areas</a></li>
+                <li><a href="attorneys.html">Attorneys</a></li>
+                <li><a href="results.html" class="active">Case Results</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+            </ul>
+        </nav>
+        <div class="header-cta-wrapper"><a href="contact.html" class="cta-btn-nav">Free Consultation</a></div>
+        <div class="hamburger" id="hamburger"><span class="bar"></span><span class="bar"></span><span
+                class="bar"></span></div>
+    </header>
+
+    <section class="page-hero">
+        <h1>Proven Case Results</h1>
+        <p style="color: var(--secondary-color); font-size: 1.2rem;">Millions Recovered. Countless Rights Protected.</p>
+    </section>
+
+    <section class="results-section">
+        <p class="disclaimer">*Disclaimer: Past results do not guarantee, warrant, or predict future outcomes in your
+            specific case.</p>
+        <div class="results-grid">
+            <div class="result-card">
+                <div class="result-amount">$12.5 Million</div>
+                <span class="result-type">Personal Injury Verdict</span>
+                <p>Secured a record-breaking jury verdict for a client suffering from catastrophic injuries due to
+                    corporate negligence.</p>
+            </div>
+            <div class="result-card">
+                <div class="result-amount">$4.2 Million</div>
+                <span class="result-type">Corporate Settlement</span>
+                <p>Successfully negotiated a massive settlement in a complex breach of contract dispute between tech
+                    startups.</p>
+            </div>
+            <div class="result-card">
+                <div class="result-amount">Case Dismissed</div>
+                <span class="result-type">Criminal Defense</span>
+                <p>All federal fraud charges fully dismissed against our client prior to trial following aggressive
+                    motion practice.</p>
+            </div>
+            <div class="result-card">
+                <div class="result-amount">Favorable Settlement</div>
+                <span class="result-type">High-Net-Worth Divorce</span>
+                <p>Protected client assets and secured full custody rights in a highly contested marital dissolution.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Apex Legal Group</h4>
+                <p>123 Justice Blvd<br>Metropolis, NY</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <p><a href="contact.html">Contact Us</a></p>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Apex Legal Group. All Rights Reserved.</div>
+    </footer>
+
+    <script>
+        document.getElementById('hamburger').addEventListener('click', function () {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

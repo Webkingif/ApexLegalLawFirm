@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Attorneys | Apex Legal Group</title>
+    <link rel="stylesheet" href="header.css">
+    <style>
+        /* Base & Shared Styles */
+        :root {
+            --primary-color: #0b2239;
+            --secondary-color: #d4af37;
+            --text-dark: #333333;
+            --text-light: #f4f4f4;
+            --bg-light: #ffffff;
+            --bg-gray: #f9f9fb;
+            --font-heading: 'Georgia', serif;
+            --font-body: 'Arial', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header */
+
+
+        /* Page Hero */
+        .page-hero {
+            background: linear-gradient(rgba(11, 34, 57, 0.85), rgba(11, 34, 57, 0.85)), url('https://images.unsplash.com/photo-1555849898-f29b2e1058cb?auto=format&fit=crop&q=80&w=1920') center/cover;
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 5%;
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Team Section */
+        .team-section {
+            padding: 5rem 5%;
+            background-color: var(--bg-gray);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+
+        .attorney-card {
+            background: var(--bg-light);
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .attorney-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .attorney-img {
+            width: 100%;
+            height: 350px;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: top center;
+        }
+
+        .attorney-info {
+            padding: 2rem;
+        }
+
+        .attorney-info h3 {
+            font-family: var(--font-heading);
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .attorney-info h4 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+            font-weight: normal;
+            font-style: italic;
+        }
+
+        .attorney-info p {
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            color: #555;
+        }
+
+        .bio-btn {
+            color: var(--primary-color);
+            font-weight: bold;
+            border: 2px solid var(--primary-color);
+            padding: 0.5rem 1.5rem;
+            border-radius: 3px;
+            transition: all 0.3s;
+        }
+
+        .bio-btn:hover {
+            background: var(--primary-color);
+            color: var(--text-light);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 3rem 5% 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-col h4 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1rem;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 768px) {
+            /*  */
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">Apex Legal</div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="practice-areas.html">Practice Areas</a></li>
+                <li><a href="attorneys.html" class="active">Attorneys</a></li>
+                <li><a href="results.html">Case Results</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+            </ul>
+        </nav>
+        <div class="header-cta-wrapper"><a href="contact.html" class="cta-btn-nav">Free Consultation</a></div>
+        <div class="hamburger" id="hamburger"><span class="bar"></span><span class="bar"></span><span
+                class="bar"></span></div>
+    </header>
+
+    <section class="page-hero">
+        <h1>Meet Our Attorneys</h1>
+        <p style="color: var(--secondary-color); font-size: 1.2rem;">Experienced. Aggressive. Dedicated.</p>
+    </section>
+
+    <section class="team-section">
+        <div class="team-grid">
+            <div class="attorney-card">
+                <div class="attorney-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800');">
+                </div>
+                <div class="attorney-info">
+                    <h3>Jonathan Hayes</h3>
+                    <h4>Managing Partner</h4>
+                    <p>Over 25 years of experience in complex corporate litigation and high-stakes mergers.</p>
+                    <a href="#" class="bio-btn">Read Full Bio</a>
+                </div>
+            </div>
+            <div class="attorney-card">
+                <div class="attorney-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800');">
+                </div>
+                <div class="attorney-info">
+                    <h3>Sarah Jenkins</h3>
+                    <h4>Senior Partner</h4>
+                    <p>Award-winning family law attorney specializing in high-net-worth divorce and custody disputes.
+                    </p>
+                    <a href="#" class="bio-btn">Read Full Bio</a>
+                </div>
+            </div>
+            <div class="attorney-card">
+                <div class="attorney-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=800');">
+                </div>
+                <div class="attorney-info">
+                    <h3>Marcus Thorne</h3>
+                    <h4>Lead Trial Attorney</h4>
+                    <p>Former federal prosecutor with an unmatched track record in criminal defense trials.</p>
+                    <a href="#" class="bio-btn">Read Full Bio</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Apex Legal Group</h4>
+                <p>123 Justice Blvd<br>Metropolis, NY</p>
+                <p>(555) 123-4567</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="practice-areas.html">Practice Areas</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Working Hours</h4>
+                <ul>
+                    <li>Mon - Fri: 8AM - 6PM</li>
+                    <li>24/7 Emergency Line</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Apex Legal Group. All Rights Reserved.</div>
+        <div class="designed">Designed by <a href="">Webkingif</a></div>
+
+    </footer>
+
+    <script>
+        document.getElementById('hamburger').addEventListener('click', function () {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

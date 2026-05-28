@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Areas | Apex Legal Group</title>
+    <link rel="stylesheet" href="header.css">
+
+    <style>
+        /* CSS Variables for Modern Law Firm Theme */
+        :root {
+            --primary-color: #0b2239;
+            /* Navy Blue */
+            --secondary-color: #d4af37;
+            /* Gold */
+            --text-dark: #333333;
+            --text-light: #f4f4f4;
+            --bg-light: #ffffff;
+            --bg-gray: #f9f9fb;
+            --font-heading: 'Georgia', serif;
+            --font-body: 'Arial', sans-serif;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Navigation / Header */
+
+        /* Internal Page Hero Section */
+        .page-hero {
+            background: linear-gradient(rgba(11, 34, 57, 0.85), rgba(11, 34, 57, 0.85)), url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=1920') center/cover;
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 5%;
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .page-hero p {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+        }
+
+        /* Practice Areas Grid */
+        .practice-areas-full {
+            padding: 5rem 5%;
+            background-color: var(--bg-gray);
+        }
+
+        .intro-text {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 4rem auto;
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .card {
+            background-color: var(--bg-light);
+            padding: 2.5rem;
+            border-top: 4px solid var(--secondary-color);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            font-family: var(--font-heading);
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        .card p {
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .card-link {
+            color: var(--secondary-color);
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        .card-link:hover {
+            text-decoration: underline;
+        }
+
+        /* CTA Banner */
+        .cta-banner {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            text-align: center;
+            padding: 4rem 5%;
+        }
+
+        .cta-banner h2 {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .cta-banner p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn-main {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .btn-main:hover {
+            transform: translateY(-3px);
+            background-color: #fce28b;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 3rem 5% 1rem;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .footer-col h4 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1rem;
+            font-size: 0.8rem;
+        }
+
+        /* Responsive Design - Mobile */
+        @media (max-width: 768px) {
+
+            .page-hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">Apex Legal</div>
+
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <!-- Note the 'active' class on Practice Areas -->
+                <li><a href="practice-areas.html" class="active">Practice Areas</a></li>
+                <li><a href="attorneys.html">Attorneys</a></li>
+                <li><a href="results.html">Case Results</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li class="mobile-cta" style="display: none;"><a href="contact.html" class="cta-btn-nav">Free
+                        Consultation</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-cta-wrapper">
+            <a href="contact.html" class="cta-btn-nav">Free Consultation</a>
+        </div>
+
+        <!-- Hamburger Icon -->
+        <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+    <!-- Internal Page Hero -->
+    <section class="page-hero">
+        <h1>Practice Areas</h1>
+        <p>Comprehensive legal strategies for complex challenges.</p>
+    </section>
+
+    <!-- Full Practice Areas Grid -->
+    <section class="practice-areas-full">
+        <div class="intro-text">
+            <p>At Apex Legal Group, our dedicated attorneys specialize in a wide range of legal disciplines. Whether you
+                are facing a corporate dispute, navigating a difficult family matter, or fighting criminal charges, we
+                have the expertise and resources required to protect your interests.</p>
+        </div>
+
+        <div class="grid-container">
+            <!-- Card 1 -->
+            <div class="card">
+                <h3>Corporate & Business Law</h3>
+                <p>We provide full-service corporate counsel, including business formation, mergers and acquisitions,
+                    contract negotiation, and complex commercial litigation.</p>
+                <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+            <!-- Card 2 -->
+            <div class="card">
+                <h3>Family Law & Divorce</h3>
+                <p>Compassionate yet firm representation in matters of high-net-worth divorce, child custody disputes,
+                    alimony, and prenuptial agreements.</p>
+                <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+            <!-- Card 3 -->
+            <div class="card">
+                <h3>Criminal Defense</h3>
+                <p>Aggressive defense strategies for clients facing state and federal charges, including white-collar
+                    crimes, drug offenses, and violent crimes.</p>
+                <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+            <!-- Card 4 -->
+            <div class="card">
+                <h3>Personal Injury</h3>
+                <p>Demanding maximum compensation for victims of catastrophic accidents, medical malpractice, product
+                    liability, and wrongful death.</p>
+                <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+            <!-- Card 5 -->
+            <div class="card">
+                <h3>Real Estate Law</h3>
+                <p>Navigating the complexities of commercial and residential real estate transactions, zoning laws,
+                    leasing agreements, and property disputes.</p>
+                <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+            <!-- Card 6 -->
+            <div class="card">
+                <h3>Employment & Labor Law</h3>
+                <p>Representing employers and employees in disputes regarding wrongful termination, discrimination, wage
+                    claims, and non-compete agreements.</p>
+                <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+            <!-- Card 7 -->
+            <div class="card">
+                <h3>Estate Planning & Probate</h3>
+                <p>Securing your family's future through customized wills, trusts, wealth preservation strategies, and
+                    efficient probate administration.</p>
+                <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+            <!-- Card 8 -->
+            <div class="card">
+                <h3>Intellectual Property</h3>
+                <p>Protecting your innovations and brand identity through trademark registration, copyright filings, and
+                    aggressive IP infringement litigation.</p>
+                <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="cta-banner">
+        <h2>Don't See Your Legal Issue Listed?</h2>
+        <p>Every legal situation is unique. Contact our office today to speak directly with an attorney who can evaluate
+            your specific case and discuss how we can help.</p>
+        <a href="contact.html" class="btn-main">Request a Free Case Evaluation</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Apex Legal Group</h4>
+                <p>123 Justice Boulevard, Suite 400<br>Metropolis, NY 10001</p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="practice-areas.html">Practice Areas</a></li>
+                    <li><a href="attorneys.html">Our Attorneys</a></li>
+                    <li><a href="results.html">Case Results</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Working Hours</h4>
+                <ul>
+                    <li>Mon - Fri: 8:00 AM - 6:00 PM</li>
+                    <li>Sat - Sun: By Appointment</li>
+                    <li>24/7 Emergency Line Available</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Apex Legal Group. All Rights Reserved. Disclaimer: The information on this website is for
+            general information purposes only. Nothing on this site should be taken as legal advice.
+        </div>
+        <div class="designed">Designed by <a href="">Webkingif</a></div>
+
+    </footer>
+
+    <!-- JavaScript for Hamburger Menu Toggle -->
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        document.querySelectorAll('nav ul li a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Testimonials | Apex Legal Group</title>
+    <link rel="stylesheet" href="header.css">
+    <style>
+        :root {
+            --primary-color: #0b2239;
+            --secondary-color: #d4af37;
+            --text-dark: #333333;
+            --text-light: #f4f4f4;
+            --bg-light: #ffffff;
+            --bg-gray: #f9f9fb;
+            --font-heading: 'Georgia', serif;
+            --font-body: 'Arial', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .page-hero {
+            background: var(--primary-color);
+            height: 30vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 5%;
+            border-bottom: 4px solid var(--secondary-color);
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+        }
+
+        .testimonials-section {
+            padding: 5rem 5%;
+            background-color: var(--bg-gray);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .testimonial-card {
+            background: var(--bg-light);
+            padding: 2.5rem;
+            border-radius: 4px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+        }
+
+        .quote-icon {
+            font-family: var(--font-heading);
+            font-size: 4rem;
+            color: var(--secondary-color);
+            opacity: 0.3;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            line-height: 1;
+        }
+
+        .stars {
+            color: #f39c12;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .client-name {
+            font-weight: bold;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 2rem 5%;
+            text-align: center;
+            margin-top: auto;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">Apex Legal</div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="practice-areas.html">Practice Areas</a></li>
+                <li><a href="attorneys.html">Attorneys</a></li>
+                <li><a href="results.html">Case Results</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="testimonials.html" class="active">Testimonials</a></li>
+            </ul>
+        </nav>
+        <div class="header-cta-wrapper"><a href="contact.html" class="cta-btn-nav">Free Consultation</a></div>
+        <div class="hamburger" id="hamburger"><span class="bar"></span><span class="bar"></span><span
+                class="bar"></span></div>
+    </header>
+
+    <section class="page-hero">
+        <h1>What Our Clients Say</h1>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="quote-icon">&ldquo;</div>
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"Apex Legal stood by me during the hardest time of my life. Their team was compassionate but fought
+                    like tigers in the courtroom. I couldn't be happier with the settlement."</p>
+                <div class="client-name">- Michael T., Personal Injury Client</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="quote-icon">&ldquo;</div>
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"We use Apex for all our corporate legal needs. They are responsive, deeply knowledgeable, and always
+                    ensure our business interests are bulletproof."</p>
+                <div class="client-name">- Elena R., CEO TechNova</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="quote-icon">&ldquo;</div>
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"Going through a divorce is terrifying, but Sarah Jenkins made the process clear and manageable. She
+                    protected my assets and my relationship with my kids."</p>
+                <div class="client-name">- David L., Family Law Client</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Apex Legal Group. All Rights Reserved.</p>
+        <div class="designed">Designed by <a href="">Webkingif</a></div>
+
+    </footer>
+
+    <script>
+        document.getElementById('hamburger').addEventListener('click', () => {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

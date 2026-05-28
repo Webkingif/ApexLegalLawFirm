@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Insights | Apex Legal Group</title>
+    <link rel="stylesheet" href="header.css">
+
+    <style>
+        :root {
+            --primary-color: #0b2239;
+            --secondary-color: #d4af37;
+            --text-dark: #333333;
+            --text-light: #f4f4f4;
+            --bg-light: #ffffff;
+            --bg-gray: #f9f9fb;
+            --font-heading: 'Georgia', serif;
+            --font-body: 'Arial', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+
+
+        .page-hero {
+            background: var(--primary-color);
+            height: 30vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 5%;
+            border-bottom: 4px solid var(--secondary-color);
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+        }
+
+        .blog-section {
+            padding: 5rem 5%;
+            background-color: var(--bg-gray);
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .blog-card {
+            background: var(--bg-light);
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .blog-img {
+            height: 200px;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .blog-content {
+            padding: 2rem;
+        }
+
+        .blog-date {
+            color: var(--secondary-color);
+            font-size: 0.85rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .blog-content h3 {
+            font-family: var(--font-heading);
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .blog-content p {
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .read-more {
+            color: var(--primary-color);
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+
+        .read-more:hover {
+            text-decoration: underline;
+            color: var(--secondary-color);
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 2rem 5%;
+            text-align: center;
+            margin-top: auto;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">Apex Legal</div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="practice-areas.html">Practice Areas</a></li>
+                <li><a href="attorneys.html">Attorneys</a></li>
+                <li><a href="results.html">Case Results</a></li>
+                <li><a href="blog.html" class="active">Insights</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+            </ul>
+        </nav>
+        <div class="header-cta-wrapper"><a href="contact.html" class="cta-btn-nav">Free Consultation</a></div>
+        <div class="hamburger" id="hamburger"><span class="bar"></span><span class="bar"></span><span
+                class="bar"></span></div>
+    </header>
+
+    <section class="page-hero">
+        <h1>Legal Insights & News</h1>
+    </section>
+
+    <section class="blog-section">
+        <div class="blog-grid">
+            <div class="blog-card">
+                <div class="blog-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=600');">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-date">May 15, 2026</span>
+                    <h3>Navigating Business Contracts in 2026</h3>
+                    <p>What new tech startups need to know about non-competes and vendor agreements in the current legal
+                        landscape.</p>
+                    <a href="#" class="read-more">Read Article &rarr;</a>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=600');">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-date">April 28, 2026</span>
+                    <h3>What to Do After a Commercial Vehicle Accident</h3>
+                    <p>Crucial first steps to take if you are involved in a collision with a semi-truck or delivery
+                        vehicle to protect your rights.</p>
+                    <a href="#" class="read-more">Read Article &rarr;</a>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1589994965851-a8f479c573a9?auto=format&fit=crop&q=80&w=600');">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-date">March 10, 2026</span>
+                    <h3>Firm News: Apex Legal Wins Top Tier Award</h3>
+                    <p>Our firm has been recognized as one of the Top 50 Litigation Boutiques by the National Legal
+                        Journal for the third consecutive year.</p>
+                    <a href="#" class="read-more">Read Article &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Apex Legal Group. All Rights Reserved.</p>
+        <div class="designed">Designed by <a href="">Webkingif</a></div>
+
+    </footer>
+
+    <script>
+        document.getElementById('hamburger').addEventListener('click', () => {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

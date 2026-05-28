@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Apex Legal Group</title>
+    <link rel="stylesheet" href="header.css">
+    <style>
+        /* CSS Variables for Modern Law Firm Theme */
+        :root {
+            --primary-color: #0b2239;
+            /* Navy Blue */
+            --secondary-color: #d4af37;
+            /* Gold */
+            --text-dark: #333333;
+            --text-light: #f4f4f4;
+            --bg-light: #ffffff;
+            --bg-gray: #f9f9fb;
+            --font-heading: 'Georgia', serif;
+            --font-body: 'Arial', sans-serif;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Navigation / Header */
+
+
+
+        /* Hamburger Menu Icon (Hidden on Desktop) */
+
+
+        /* Internal Page Hero Section */
+        .page-hero {
+            background: linear-gradient(rgba(11, 34, 57, 0.85), rgba(11, 34, 57, 0.85)), url('https://images.unsplash.com/photo-1589391886645-d51941baf7fb?auto=format&fit=crop&q=80&w=1920') center/cover;
+            height: 40vh;
+            /* Shorter than the homepage hero */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 5%;
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .page-hero p {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+        }
+
+        /* Our Story Section */
+        .about-story {
+            display: flex;
+            align-items: center;
+            padding: 5rem 5%;
+            gap: 4rem;
+            background-color: var(--bg-light);
+        }
+
+        .story-text {
+            flex: 1;
+        }
+
+        .story-text h2 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .story-text p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .story-image {
+            flex: 1;
+            background: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800') center/cover;
+            height: 450px;
+            border-radius: 4px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Core Values Section */
+        .core-values {
+            padding: 5rem 5%;
+            background-color: var(--bg-gray);
+            text-align: center;
+        }
+
+        .core-values h2 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 3rem;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .value-card {
+            background-color: var(--bg-light);
+            padding: 2.5rem 2rem;
+            border-radius: 4px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .value-card h3 {
+            font-family: var(--font-heading);
+            color: var(--secondary-color);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 3rem 5% 1rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .footer-col h4 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1rem;
+            font-size: 0.8rem;
+        }
+
+        /* Responsive Design - Mobile */
+        @media (max-width: 768px) {
+
+
+
+
+            .about-story {
+                flex-direction: column;
+            }
+
+            .page-hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .story-image {
+                width: 100%;
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">Apex Legal</div>
+
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <!-- Note the 'active' class on About Us -->
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="practice-areas.html">Practice Areas</a></li>
+                <li><a href="attorneys.html">Attorneys</a></li>
+                <li><a href="results.html">Case Results</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li class="mobile-cta" style="display: none;"><a href="contact.html" class="cta-btn-nav">Free
+                        Consultation</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-cta-wrapper">
+            <a href="contact.html" class="cta-btn-nav">Free Consultation</a>
+        </div>
+
+        <!-- Hamburger Icon -->
+        <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+    <!-- Internal Page Hero -->
+    <section class="page-hero">
+        <h1>About Apex Legal Group</h1>
+        <p>A legacy of excellence. A commitment to justice.</p>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="about-story">
+        <div class="story-text">
+            <h2>Our Story</h2>
+            <p>Founded in 2004, Apex Legal Group began with a simple yet powerful mission: to provide everyday people
+                and businesses with the same caliber of aggressive, high-quality legal representation typically reserved
+                for massive corporations.</p>
+            <p>What started as a boutique, two-attorney firm in the heart of Metropolis has grown into an award-winning
+                legal powerhouse. We have successfully represented thousands of clients, securing multi-million dollar
+                verdicts and guiding businesses through complex legal landscapes.</p>
+            <p>We believe that successful legal outcomes are built on preparation, strategy, and an unwavering
+                dedication to our clients' best interests. When you hire Apex Legal Group, you are not just getting an
+                attorney; you are getting a dedicated team ready to champion your cause.</p>
+        </div>
+        <div class="story-image"></div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="core-values">
+        <h2>Our Core Values</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <h3>Integrity</h3>
+                <p>We operate with complete transparency. We provide honest case evaluations, clear communication
+                    regarding fees, and realistic expectations about your legal journey.</p>
+            </div>
+            <div class="value-card">
+                <h3>Relentless Advocacy</h3>
+                <p>We are not afraid to go to trial. While we negotiate fiercely for fair settlements, our attorneys
+                    prepare every case as if it will be presented before a judge and jury.</p>
+            </div>
+            <div class="value-card">
+                <h3>Client-Centric Approach</h3>
+                <p>You are more than a case number. We take the time to understand your unique circumstances, goals, and
+                    fears, tailoring our legal strategies to fit your specific needs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Apex Legal Group</h4>
+                <p>123 Justice Boulevard, Suite 400<br>Metropolis, NY 10001</p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="practice-areas.html">Practice Areas</a></li>
+                    <li><a href="attorneys.html">Our Attorneys</a></li>
+                    <li><a href="results.html">Case Results</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Working Hours</h4>
+                <ul>
+                    <li>Mon - Fri: 8:00 AM - 6:00 PM</li>
+                    <li>Sat - Sun: By Appointment</li>
+                    <li>24/7 Emergency Line Available</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Apex Legal Group. All Rights Reserved. Disclaimer: The information on this website is for
+            general information purposes only. Nothing on this site should be taken as legal advice.
+        </div>
+        <div class="designed">Designed by <a href="">Webkingif</a></div>
+    </footer>
+
+    <!-- JavaScript for Hamburger Menu Toggle -->
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        document.querySelectorAll('nav ul li a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
